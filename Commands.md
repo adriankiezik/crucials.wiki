@@ -1,4 +1,3 @@
-# Commands
 All commands in the latest release of Crucial.
 ## /fly [player]
 Description: Enables flying. <br>
