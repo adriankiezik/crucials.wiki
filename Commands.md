@@ -7,5 +7,5 @@ Usage: /fly (player) <br>
 Permission: crucials.fly
 ## /msg
 Description: Sends private message. <br>
-Usage: /msg [player] <br>
+Usage: /msg [player] [message] <br>
 Permission: No permission (default to no op players)
